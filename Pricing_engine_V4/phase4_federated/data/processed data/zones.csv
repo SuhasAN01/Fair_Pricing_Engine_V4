@@ -1,0 +1,31 @@
+name,division,region_type,zone,area_type,service_type,market_distance
+Bagalkot,Unknown,Rural,zone 1,RESEDENTIAL,ELEC,proximal
+Ballari,Unknown,Rural,zone 2,COMMERCIAL,PLUM,distant
+Belagavi,Unknown,Urban,zone 1,INDUSTRIAL,AC,proximal
+Bengaluru Rural,Unknown,Rural,zone 3,COMMNERCIAL,AC,proximal
+Bengaluru Urban,Unknown,Urban,zone 2,COMMERCIAL,AC,proximal
+Bidar,Unknown,Rural,zone 3,RESEDENTIAL,ELEC,distant
+Chamarajanagar,Unknown,Semi-Urban,zone 3,INDUSTRIAL,DRIV,distant
+Chikballapur,Unknown,Rural,zone 1,RESEDENTIAL,PLUM,distant
+Chikkamagaluru,Unknown,Semi-Urban,zone 2,INDUSTRIAL,ELEC,proximal
+Chitradurga,Unknown,Urban,zone 2,COMMNERCIAL,ELEC,proximal
+Dakshina Kannada,Unknown,Semi-Urban,zone 3,COMMERCIAL,PLUM,distant
+Davanagere,Unknown,Semi-Urban,zone 1,INDUSTRIAL,AC,distant
+Dharwad,Unknown,Semi-Urban,zone 1,COMMERCIAL,AC,distant
+Gadag,Unknown,Rural,zone 2,RESEDENTIAL,AC,distant
+Hassan,Unknown,Rural,zone 1,RESEDENTIAL,ELEC,proximal
+Haveri,Unknown,Rural,zone 3,COMMERCIAL,DRIV,proximal
+Kalaburagi,Unknown,Rural,zone 1,INDUSTRIAL,DRIV,proximal
+Kodagu,Unknown,Rural,zone 3,INDUSTRIAL,ELEC,proximal
+Kolar,Unknown,Rural,zone 3,INDUSTRIAL,DRIV,distant
+Koppal,Unknown,Rural,zone 1,COMMERCIAL,PLUM,proximal
+Mandya,Unknown,Semi-Urban,zone 2,RESEDENTIAL,ELEC,proximal
+Mysuru,Unknown,Rural,zone 2,RESEDENTIAL,ELEC,proximal
+Raichur,Unknown,Rural,zone 3,COMMERCIAL,PLUM,distant
+Ramanagara,Unknown,Rural,zone 1,INDUSTRIAL,AC,proximal
+Shivamogga,Unknown,Semi-Urban,zone 3,INDUSTRIAL,AC,proximal
+Tumakuru,Unknown,Rural,zone 2,RESEDENTIAL,AC,proximal
+Udupi,Unknown,Rural,zone 2,RESEDENTIAL,ELEC,distant
+Uttara Kannada,Unknown,Rural,zone 3,COMMERCIAL,DRIV,proximal
+Vijayapura,Unknown,Semi-Urban,zone 1,COMMERCIAL,DRIV,distant
+Yadgir,Unknown,Semi-Urban,zone 3,COMMERCIAL,ELEC,proximal

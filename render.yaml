@@ -1,0 +1,46 @@
+services:
+  # ─── Backend (FastAPI) ────────────────────────────────────────────────────
+  - type: web
+    name: shramic-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: shramic-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://shramic-frontend.onrender.com
+      - key: DEBUG
+        value: "false"
+      - key: URBAN_MIN_WAGE
+        value: "250.0"
+    healthCheckPath: /health
+    autoDeploy: false
+
+  # ─── Frontend (Next.js) ───────────────────────────────────────────────────
+  - type: web
+    name: shramic-frontend
+    runtime: docker
+    dockerfilePath: ./frontend/Dockerfile
+    dockerContext: ./frontend
+    plan: free
+    envVars:
+      - key: NEXT_PUBLIC_API_URL
+        fromService:
+          type: web
+          name: shramic-backend
+          property: host
+          format: https://{host}/api/v1
+    autoDeploy: false
+
+# ─── PostgreSQL Database ──────────────────────────────────────────────────────
+databases:
+  - name: shramic-db
+    plan: free
+    databaseName: pricing_engine
+    user: postgres

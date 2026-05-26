@@ -1,0 +1,501 @@
+id,name,district_id,type,reliability_score,created_at
+1,"Hegde, Borde and Mangal",Udupi,Individual Customer,3.9,2018-02-07
+2,Kurian Ltd,Yadgir,Corporate,4.2,2018-06-26
+3,"Mital, Mannan and Modi",Yadgir,Individual Customer,3.6,2025-10-01
+4,"Palan, Char and Walla",Haveri,Individual Customer,4.1,2019-08-28
+5,"Sridhar, Sarna and Sengupta",Chamarajanagar,Individual Customer,4.0,2017-09-10
+6,Gala and Sons,Raichur,Individual Customer,4.3,2024-03-07
+7,Dewan-Mittal,Chikballapur,Individual Customer,3.2,2017-02-18
+8,Lala Group,Ballari,Individual Customer,4.4,2018-01-17
+9,Atwal PLC,Davanagere,Individual Customer,4.5,2017-12-15
+10,Rege and Sons,Chitradurga,Individual Customer,4.3,2022-05-24
+11,"Dutta, Rastogi and Dugar",Chitradurga,Individual Customer,3.8,2021-09-28
+12,"Basak, Chana and Bandi",Dakshina Kannada,Corporate,4.7,2021-08-30
+13,"Saxena, Sura and Pingle",Chamarajanagar,Individual Customer,4.5,2025-06-27
+14,Mohan Inc,Ramanagara,Individual Customer,4.6,2016-10-03
+15,"Chana, Shroff and Pillai",Koppal,Corporate,4.2,2020-05-15
+16,"Mittal, Tank and Mander",Udupi,Individual Customer,3.9,2023-06-20
+17,Dass-Garde,Ramanagara,Corporate,4.3,2023-06-13
+18,Menon-Balasubramanian,Kalaburagi,Individual Customer,3.5,2022-05-30
+19,Jhaveri Ltd,Tumakuru,Individual Customer,4.4,2018-12-12
+20,"Madan, Peri and Bansal",Uttara Kannada,Corporate,3.6,2016-05-01
+21,Nath Group,Bagalkot,Individual Customer,3.4,2020-04-13
+22,Ramanathan LLC,Chikkamagaluru,Corporate,3.2,2017-05-27
+23,"Narain, Chadha and Handa",Bengaluru Urban,Individual Customer,4.5,2018-11-26
+24,Behl-Saha,Mandya,Individual Customer,3.9,2018-04-01
+25,Sibal-Dhawan,Chitradurga,Corporate,4.2,2018-01-09
+26,"Sen, Sant and Chanda",Tumakuru,Individual Customer,3.6,2021-06-30
+27,Bhatnagar-Chander,Shivamogga,Individual Customer,4.1,2017-02-13
+28,Bath PLC,Hassan,Corporate,4.0,2017-01-16
+29,Bora-Dara,Kalaburagi,Individual Customer,4.3,2024-05-19
+30,Dutt Ltd,Bengaluru Rural,Corporate,3.2,2024-02-05
+31,"Srinivas, Batra and Shere",Kalaburagi,Individual Customer,4.4,2021-01-27
+32,"Bhasin, Sur and Samra",Ballari,Individual Customer,4.5,2019-01-12
+33,"Raju, Bal and Ben",Udupi,Corporate,4.3,2021-05-30
+34,Lata PLC,Haveri,Individual Customer,3.8,2025-10-20
+35,Agarwal-Kalita,Davanagere,Corporate,4.7,2025-05-05
+36,Pingle-Pradhan,Uttara Kannada,Individual Customer,4.5,2022-09-16
+37,Dhawan Group,Kodagu,Individual Customer,4.6,2016-05-02
+38,Banik Inc,Davanagere,Corporate,4.2,2022-02-25
+39,"Loyal, Rout and Sodhi",Vijayapura,Individual Customer,3.9,2022-01-11
+40,Comar Ltd,Dakshina Kannada,Individual Customer,4.3,2023-05-23
+41,Sankar-Patla,Yadgir,Corporate,3.5,2019-06-14
+42,Maharaj Inc,Gadag,Individual Customer,4.4,2018-10-19
+43,Divan Ltd,Dakshina Kannada,Corporate,3.6,2024-02-10
+44,Varty-Oza,Kolar,Individual Customer,3.4,2024-12-28
+45,"Kunda, Bhatnagar and Dugal",Tumakuru,Individual Customer,3.2,2026-01-12
+46,Natarajan-Lad,Kodagu,Corporate,4.5,2024-06-15
+47,"Kala, Dugal and Loke",Chitradurga,Individual Customer,3.8,2019-10-04
+48,"Chowdhury, Patla and Som",Bengaluru Urban,Individual Customer,4.1,2017-09-07
+49,"Bhatia, Thaman and Bawa",Dakshina Kannada,Corporate,4.3,2019-03-23
+50,Kala-Tripathi,Ramanagara,Individual Customer,3.7,2025-09-18
+51,Nayar PLC,Chikkamagaluru,Corporate,4.6,2025-04-29
+52,Dey-Bora,Dakshina Kannada,Individual Customer,4.2,2019-09-24
+53,Kunda-Acharya,Gadag,Individual Customer,3.9,2021-03-30
+54,Mangat-Bhardwaj,Tumakuru,Corporate,4.4,2024-05-29
+55,Krishnamurthy Group,Tumakuru,Individual Customer,3.5,2025-09-28
+56,Khalsa Ltd,Koppal,Corporate,4.0,2022-05-09
+57,Sampath-Doshi,Kalaburagi,Individual Customer,4.3,2024-05-17
+58,Master and Sons,Koppal,Individual Customer,3.6,2019-02-16
+59,Manne PLC,Belagavi,Corporate,4.5,2022-03-23
+60,Goswami-Patel,Gadag,Individual Customer,4.7,2016-05-23
+61,Natarajan-Nagi,Bagalkot,Individual Customer,3.8,2020-04-14
+62,Jha and Sons,Uttara Kannada,Corporate,4.2,2018-01-22
+63,"Chana, Randhawa and Konda",Ballari,Individual Customer,3.9,2016-09-22
+64,Khatri-Lata,Tumakuru,Corporate,4.1,2018-01-30
+65,Doctor-Zachariah,Mandya,Individual Customer,4.4,2018-07-26
+66,Anand Inc,Mandya,Individual Customer,3.3,2019-06-13
+67,Aggarwal LLC,Belagavi,Corporate,4.6,2021-12-08
+68,"Shukla, Sarraf and Kadakia",Bengaluru Urban,Individual Customer,4.2,2022-12-28
+69,"Dube, Parmar and Rana",Udupi,Corporate,3.7,2020-05-27
+70,"Goyal, Rout and Jaggi",Udupi,Individual Customer,4.0,2022-03-10
+71,Thakkar-Sanghvi,Dakshina Kannada,Individual Customer,4.5,2023-03-15
+72,Pandit-Roy,Belagavi,Corporate,3.8,2025-12-13
+73,Viswanathan Ltd,Dakshina Kannada,Individual Customer,4.3,2023-11-26
+74,Srinivas-Gara,Ballari,Individual Customer,4.1,2024-03-19
+75,"Mandal, Garde and Agarwal",Mandya,Corporate,3.6,2024-06-18
+76,Lal-Yohannan,Kodagu,Individual Customer,4.4,2018-06-22
+77,"Soman, Bedi and Bose",Mysuru,Corporate,3.9,2020-09-30
+78,Kapoor Inc,Chitradurga,Individual Customer,4.7,2024-12-19
+79,"Narain, Rama and Sridhar",Kalaburagi,Individual Customer,4.2,2020-06-29
+80,Bava and Sons,Dharwad,Corporate,3.5,2018-03-01
+81,Barman-Chaudhari,Koppal,Individual Customer,4.3,2024-09-12
+82,"Ramesh, Minhas and Chadha",Haveri,Corporate,4.0,2021-09-26
+83,"Dugal, Muni and Agate",Uttara Kannada,Individual Customer,3.8,2019-07-18
+84,Goyal-Bal,Yadgir,Individual Customer,4.6,2022-04-07
+85,Magar-Reddy,Hassan,Corporate,4.1,2017-03-01
+86,Goel LLC,Tumakuru,Individual Customer,3.7,2024-07-13
+87,Lalla-Nori,Chitradurga,Individual Customer,4.4,2019-11-09
+88,"Ramakrishnan, Sant and Desai",Bengaluru Urban,Corporate,3.9,2016-03-25
+89,Rastogi-Tella,Bengaluru Urban,Individual Customer,4.5,2017-09-10
+90,Dhar Group,Kalaburagi,Corporate,4.2,2019-12-12
+91,"Garg, Lata and Amble",Raichur,Individual Customer,3.6,2021-11-27
+92,Nigam PLC,Davanagere,Individual Customer,4.3,2021-07-28
+93,"Ghose, Virk and Brahmbhatt",Belagavi,Corporate,4.0,2024-08-04
+94,"Basak, Shan and Pau",Tumakuru,Individual Customer,3.8,2020-04-22
+95,"Narasimhan, Chand and Krishna",Raichur,Corporate,4.6,2020-05-12
+96,Uppal Ltd,Udupi,Individual Customer,4.1,2016-09-09
+97,Bandi-Chand,Bengaluru Urban,Individual Customer,3.7,2025-01-08
+98,"Bhattacharyya, Karpe and Pathak",Belagavi,Corporate,4.4,2016-09-23
+99,Samra LLC,Koppal,Individual Customer,3.9,2024-12-25
+100,Ganguly-Naidu,Udupi,Individual Customer,4.5,2023-04-20
+101,Mall LLC,Mandya,Corporate,4.2,2016-04-10
+102,"Kapoor, Grewal and Khosla",Belagavi,Individual Customer,3.6,2019-05-05
+103,"Sathe, Kala and Chaudhary",Ramanagara,Corporate,4.3,2022-08-08
+104,Dhingra-Dyal,Belagavi,Individual Customer,4.0,2018-02-21
+105,"Devan, Rajan and Sandhu",Gadag,Individual Customer,3.8,2016-06-27
+106,Rastogi-Rout,Bidar,Corporate,4.6,2017-11-12
+107,"Walia, Chaudhari and Mital",Kodagu,Individual Customer,4.1,2025-09-21
+108,Borra and Sons,Bagalkot,Corporate,3.7,2017-11-17
+109,Apte Group,Shivamogga,Individual Customer,4.4,2020-04-02
+110,"Mangat, Mann and Konda",Kalaburagi,Individual Customer,3.9,2025-03-08
+111,Kunda-Balakrishnan,Mysuru,Corporate,4.5,2023-03-05
+112,Venkatesh-Mani,Tumakuru,Individual Customer,4.2,2020-09-02
+113,"Wadhwa, Salvi and Sandal",Davanagere,Individual Customer,3.6,2020-07-22
+114,Vohra PLC,Dakshina Kannada,Corporate,4.3,2023-04-10
+115,"Chana, Hayer and Narain",Davanagere,Individual Customer,4.0,2024-09-05
+116,"Chaudhary, Nadig and Chandra",Chikkamagaluru,Corporate,3.8,2023-07-26
+117,Narayan Inc,Dharwad,Individual Customer,4.6,2025-06-16
+118,Prabhakar-Nair,Kolar,Individual Customer,4.1,2025-12-06
+119,"Buch, Babu and Kurian",Dakshina Kannada,Corporate,3.7,2023-03-03
+120,"Chana, Sachdeva and Lad",Belagavi,Individual Customer,4.4,2017-08-20
+121,"Mital, Raja and Thaman",Shivamogga,Corporate,3.9,2017-09-10
+122,Sastry PLC,Ramanagara,Individual Customer,4.5,2022-03-20
+123,Sane Ltd,Vijayapura,Individual Customer,4.2,2021-06-12
+124,"Badal, Ahuja and Chawla",Chikballapur,Corporate,3.6,2017-02-02
+125,Thaker-Mutti,Dharwad,Individual Customer,4.3,2017-12-05
+126,Varughese-Nadig,Uttara Kannada,Individual Customer,4.0,2024-11-07
+127,Soman Ltd,Hassan,Corporate,3.8,2025-05-18
+128,"Lata, Chokshi and Kohli",Mandya,Individual Customer,4.6,2017-06-14
+129,"Mukhopadhyay, Bali and Gera",Belagavi,Corporate,4.1,2020-10-15
+130,Sastry LLC,Chamarajanagar,Individual Customer,3.7,2024-06-03
+131,Khosla PLC,Tumakuru,Individual Customer,4.4,2024-07-06
+132,Mukherjee-Chand,Chamarajanagar,Corporate,3.9,2021-01-16
+133,"Saran, Tailor and Solanki",Mandya,Individual Customer,4.5,2020-06-07
+134,Arora-Ganguly,Bidar,Corporate,4.2,2021-05-18
+135,Sami Inc,Yadgir,Individual Customer,3.6,2021-10-28
+136,Pathak-Bobal,Bidar,Individual Customer,4.3,2025-12-21
+137,Mahal-Chanda,Kolar,Corporate,4.0,2016-11-28
+138,"Hora, Mitra and Ramanathan",Yadgir,Individual Customer,3.8,2019-07-02
+139,"Naidu, Dey and Merchant",Ramanagara,Individual Customer,4.6,2016-11-18
+140,Khanna Inc,Bidar,Corporate,4.1,2018-09-11
+141,"Tella, Sule and Agrawal",Ramanagara,Individual Customer,3.7,2018-04-12
+142,Raman LLC,Dakshina Kannada,Corporate,4.4,2021-02-17
+143,Joshi-Sani,Kolar,Individual Customer,3.9,2021-05-11
+144,Dixit PLC,Chitradurga,Individual Customer,4.5,2021-04-24
+145,Pandit-Sha,Kodagu,Corporate,4.2,2022-03-19
+146,"Sarna, Kala and Chatterjee",Vijayapura,Individual Customer,3.6,2019-05-18
+147,Kara-Andra,Mandya,Corporate,4.3,2021-02-14
+148,Sekhon-Bhavsar,Chikballapur,Individual Customer,4.0,2023-05-10
+149,Cherian-Chand,Uttara Kannada,Individual Customer,3.8,2022-03-26
+150,Panchal-Chakrabarti,Chamarajanagar,Corporate,4.6,2018-08-29
+151,Dugar-More,Chitradurga,Individual Customer,4.1,2023-02-23
+152,Sagar and Sons,Bengaluru Rural,Individual Customer,3.7,2023-09-19
+153,"Dora, Dave and Savant",Mandya,Corporate,4.4,2024-12-11
+154,Gala and Sons,Ramanagara,Individual Customer,3.9,2021-12-22
+155,Arya PLC,Chikballapur,Corporate,4.5,2024-11-03
+156,"Bhalla, Das and Gupta",Dharwad,Individual Customer,4.2,2021-05-25
+157,Narayanan Ltd,Bagalkot,Individual Customer,3.6,2018-10-09
+158,"Peri, Savant and Bail",Chikkamagaluru,Corporate,4.3,2022-01-03
+159,Kapoor-Puri,Kolar,Individual Customer,4.0,2017-03-31
+160,Dalal Group,Shivamogga,Corporate,3.8,2016-09-19
+161,Chatterjee-Prasad,Raichur,Individual Customer,4.6,2022-03-03
+162,Choudhry-Nagy,Bidar,Individual Customer,4.1,2017-10-20
+163,Vora Group,Koppal,Corporate,3.7,2016-04-12
+164,Borde and Sons,Uttara Kannada,Individual Customer,4.4,2023-08-23
+165,Batra-Date,Bagalkot,Individual Customer,3.9,2023-08-18
+166,Sandhu PLC,Bidar,Corporate,4.5,2018-05-29
+167,Doshi-Garde,Bidar,Individual Customer,4.2,2018-09-29
+168,Bal-Nagy,Chikballapur,Corporate,3.6,2023-07-09
+169,Oak-Datta,Koppal,Individual Customer,4.3,2019-01-06
+170,Dhawan LLC,Kalaburagi,Individual Customer,4.0,2021-09-06
+171,Sandhu-Halder,Ramanagara,Corporate,3.8,2024-11-14
+172,Parmar-Jaggi,Haveri,Individual Customer,4.6,2019-11-04
+173,Hans Group,Udupi,Corporate,4.1,2018-05-21
+174,Som-Khanna,Kolar,Individual Customer,3.7,2023-08-24
+175,Sem-Minhas,Yadgir,Individual Customer,4.4,2022-06-06
+176,Deshpande Inc,Bengaluru Urban,Corporate,3.9,2023-11-21
+177,Nigam-Bala,Tumakuru,Individual Customer,4.5,2021-09-27
+178,"Sani, Wable and Viswanathan",Bengaluru Rural,Individual Customer,4.2,2022-02-16
+179,Biswas and Sons,Davanagere,Corporate,3.6,2021-09-13
+180,"Basu, Khalsa and Cherian",Tumakuru,Individual Customer,4.3,2024-01-02
+181,Buch Group,Ballari,Corporate,4.0,2023-11-11
+182,Naik-Gaba,Bidar,Individual Customer,3.8,2017-10-26
+183,"Brahmbhatt, Nagi and Vohra",Ballari,Individual Customer,4.6,2024-01-08
+184,Bhavsar-Chahal,Kodagu,Corporate,4.1,2025-10-05
+185,Sagar Inc,Tumakuru,Individual Customer,3.7,2016-05-29
+186,"Thaman, Wable and Barad",Vijayapura,Corporate,4.4,2018-01-01
+187,"Wable, Jha and Dasgupta",Kalaburagi,Individual Customer,3.9,2026-02-14
+188,"Luthra, Dhar and Kanda",Kolar,Individual Customer,4.5,2020-06-21
+189,Raghavan Ltd,Mysuru,Corporate,4.2,2016-07-23
+190,"Parekh, Modi and Bahl",Ramanagara,Individual Customer,3.6,2022-02-02
+191,"Dave, Mital and Dube",Vijayapura,Individual Customer,4.3,2016-07-17
+192,"Bava, Chakrabarti and Peri",Kalaburagi,Corporate,4.0,2025-07-21
+193,Deol and Sons,Chikballapur,Individual Customer,3.8,2024-04-23
+194,"Bajaj, Bhattacharyya and Ravi",Dharwad,Corporate,4.6,2019-02-18
+195,Bajaj Group,Tumakuru,Individual Customer,4.1,2020-02-19
+196,Sampath Inc,Shivamogga,Individual Customer,3.7,2020-12-15
+197,Shan-Zacharia,Udupi,Corporate,4.4,2017-05-27
+198,Basu LLC,Chamarajanagar,Individual Customer,3.9,2024-05-31
+199,Sha Inc,Chitradurga,Corporate,4.5,2016-08-11
+200,Bajaj-Mody,Dharwad,Individual Customer,4.2,2017-05-05
+201,"Natarajan, Bhasin and Bhardwaj",Udupi,Individual Customer,3.6,2018-08-10
+202,Choudhary-Srinivas,Tumakuru,Corporate,4.3,2025-11-12
+203,Sarkar-Balan,Bengaluru Rural,Individual Customer,4.0,2025-12-12
+204,Patla-Rai,Davanagere,Individual Customer,3.8,2022-06-06
+205,Kohli Group,Bidar,Corporate,4.6,2022-02-02
+206,"Gokhale, Borah and Mangat",Uttara Kannada,Individual Customer,4.1,2020-05-06
+207,Wali Inc,Vijayapura,Corporate,3.7,2024-07-29
+208,Bora-Cheema,Belagavi,Individual Customer,4.4,2023-11-24
+209,Dutta-Vohra,Bengaluru Urban,Individual Customer,3.9,2020-06-25
+210,"Sem, Lanka and Sawhney",Bidar,Corporate,4.5,2021-07-03
+211,"Puri, Mistry and Dara",Ramanagara,Individual Customer,4.2,2020-12-30
+212,"Sengupta, Kapadia and Panchal",Ramanagara,Corporate,3.6,2021-05-30
+213,Bhardwaj-Thaker,Bagalkot,Individual Customer,4.3,2020-08-21
+214,"Prakash, Lala and Agarwal",Chamarajanagar,Individual Customer,4.0,2016-07-09
+215,Bera and Sons,Mandya,Corporate,3.8,2020-03-25
+216,Prashad-Raval,Kalaburagi,Individual Customer,4.6,2023-06-28
+217,"Yadav, Goda and Aggarwal",Koppal,Individual Customer,4.1,2020-04-16
+218,"Baral, Shetty and Randhawa",Yadgir,Corporate,3.7,2022-12-11
+219,Yogi PLC,Gadag,Individual Customer,4.4,2023-05-24
+220,Vaidya-Majumdar,Belagavi,Corporate,3.9,2024-07-13
+221,Chopra and Sons,Kolar,Individual Customer,4.5,2023-03-16
+222,"Barad, Rau and Soman",Koppal,Individual Customer,4.2,2019-02-25
+223,"Venkataraman, Gala and Bhargava",Bengaluru Urban,Corporate,3.6,2024-01-12
+224,Golla Inc,Mandya,Individual Customer,4.3,2019-08-07
+225,Sethi Inc,Bengaluru Urban,Corporate,4.0,2021-03-14
+226,Golla and Sons,Bidar,Individual Customer,3.8,2026-01-04
+227,"Khatri, Devan and Parikh",Mysuru,Individual Customer,4.6,2025-08-24
+228,Mall PLC,Hassan,Corporate,4.1,2025-04-28
+229,Dave-Sastry,Shivamogga,Individual Customer,3.7,2023-02-26
+230,Sathe-Tara,Ballari,Individual Customer,4.4,2020-12-10
+231,Gera-Char,Shivamogga,Corporate,3.9,2016-11-23
+232,Vora Ltd,Belagavi,Individual Customer,4.5,2020-09-01
+233,Sachar-Loyal,Dharwad,Corporate,4.2,2023-07-09
+234,"Sanghvi, Wali and Nagy",Bengaluru Urban,Individual Customer,3.6,2023-02-13
+235,"Dave, Keer and Narasimhan",Ballari,Individual Customer,4.3,2020-07-15
+236,Chand-Sani,Ramanagara,Corporate,4.0,2016-06-27
+237,Sabharwal-Kurian,Bengaluru Urban,Individual Customer,3.8,2018-11-22
+238,Kunda Ltd,Mysuru,Corporate,4.6,2021-04-06
+239,Prasad-Bava,Kalaburagi,Individual Customer,4.1,2024-08-27
+240,Sankaran PLC,Yadgir,Individual Customer,3.7,2025-03-21
+241,Kapadia Group,Yadgir,Corporate,4.4,2020-10-15
+242,Kara Inc,Ramanagara,Individual Customer,3.9,2017-07-19
+243,"Ramachandran, Peri and Malhotra",Chitradurga,Individual Customer,4.5,2024-03-24
+244,Naik Ltd,Gadag,Corporate,4.2,2023-02-26
+245,Majumdar-Balay,Chamarajanagar,Individual Customer,3.6,2020-02-26
+246,"Jaggi, Comar and Dyal",Mysuru,Corporate,4.3,2019-10-23
+247,Salvi and Sons,Mandya,Individual Customer,4.0,2017-10-13
+248,"Boase, Pillai and Luthra",Tumakuru,Individual Customer,3.8,2019-11-09
+249,Ramesh-Som,Kalaburagi,Corporate,4.6,2023-03-20
+250,Chowdhury Ltd,Shivamogga,Individual Customer,4.1,2018-02-07
+251,Kadakia-Butala,Bidar,Corporate,3.7,2017-05-04
+252,Jayaraman PLC,Chitradurga,Individual Customer,4.4,2023-11-26
+253,"Soni, Chaudry and Sodhi",Kodagu,Individual Customer,3.9,2020-03-25
+254,"Murty, Dhingra and Majumdar",Mandya,Corporate,4.5,2021-05-13
+255,Dhingra Inc,Yadgir,Individual Customer,4.2,2024-03-31
+256,Patla Inc,Bagalkot,Individual Customer,3.6,2018-04-26
+257,Gara-Natarajan,Dakshina Kannada,Corporate,4.3,2016-05-22
+258,"Shroff, Talwar and Hari",Bengaluru Urban,Individual Customer,4.0,2017-11-10
+259,Mallick-Sandhu,Dharwad,Corporate,3.8,2022-03-08
+260,"Parmer, Kara and Kumar",Udupi,Individual Customer,4.6,2024-02-25
+261,Goyal LLC,Chamarajanagar,Individual Customer,4.1,2018-08-25
+262,Chowdhury Group,Davanagere,Corporate,3.7,2021-05-28
+263,Iyengar-Lata,Davanagere,Individual Customer,4.4,2018-09-16
+264,"Dixit, Pall and Bir",Udupi,Corporate,3.9,2024-12-16
+265,"Cheema, Ghosh and Arya",Tumakuru,Individual Customer,4.5,2020-12-24
+266,Mishra Inc,Mandya,Individual Customer,4.2,2025-09-18
+267,"Tank, Tata and Boase",Yadgir,Corporate,3.6,2022-03-18
+268,Keer-Salvi,Mysuru,Individual Customer,4.3,2019-02-17
+269,Sane Inc,Davanagere,Individual Customer,4.0,2024-09-11
+270,Atwal Ltd,Raichur,Corporate,3.8,2019-12-18
+271,Karan-D’Alia,Udupi,Individual Customer,4.6,2016-08-04
+272,Date Inc,Bengaluru Rural,Corporate,4.1,2026-03-14
+273,"Kari, Wagle and Kuruvilla",Hassan,Individual Customer,3.7,2017-04-11
+274,Gour-Jani,Chikkamagaluru,Individual Customer,4.4,2021-06-11
+275,Mannan Group,Yadgir,Corporate,3.9,2019-08-13
+276,Dugal Inc,Dakshina Kannada,Individual Customer,4.5,2018-11-21
+277,"Kamdar, Bhat and Din",Dharwad,Corporate,4.2,2017-04-12
+278,"Bail, Reddy and Batra",Yadgir,Individual Customer,3.6,2025-05-05
+279,Dave-Rattan,Uttara Kannada,Individual Customer,4.3,2018-10-18
+280,Nagy LLC,Belagavi,Corporate,4.0,2026-02-11
+281,Pandey-Iyer,Shivamogga,Individual Customer,3.8,2023-04-23
+282,Gupta-Chadha,Bengaluru Urban,Individual Customer,4.6,2025-01-20
+283,"Goda, Sarna and Dave",Yadgir,Corporate,4.1,2019-11-23
+284,"Bhasin, Chatterjee and Kale",Bengaluru Rural,Individual Customer,3.7,2024-01-02
+285,"Taneja, Saran and Radhakrishnan",Bidar,Corporate,4.4,2023-07-22
+286,"Rama, Chopra and Pau",Kodagu,Individual Customer,3.9,2021-08-19
+287,"Gokhale, Purohit and Koshy",Ballari,Individual Customer,4.5,2019-11-27
+288,"Char, Ratta and Guha",Koppal,Corporate,4.2,2020-12-20
+289,Prabhakar-Khanna,Ramanagara,Individual Customer,3.6,2017-06-24
+290,Vora and Sons,Belagavi,Corporate,4.3,2018-11-10
+291,"Ramakrishnan, Batta and Ravel",Uttara Kannada,Individual Customer,4.0,2022-07-17
+292,Krish Group,Gadag,Individual Customer,3.8,2021-02-18
+293,Chahal-Borah,Bengaluru Urban,Corporate,4.6,2019-12-11
+294,Gera Group,Kalaburagi,Individual Customer,4.1,2021-06-08
+295,"Mukhopadhyay, Rau and Morar",Vijayapura,Individual Customer,3.7,2026-01-27
+296,"Murthy, Ratta and Korpal",Dakshina Kannada,Corporate,4.4,2019-12-23
+297,Rai-Vohra,Uttara Kannada,Individual Customer,3.9,2023-04-09
+298,Sinha-Nayar,Vijayapura,Corporate,4.5,2023-04-28
+299,Ghosh PLC,Mandya,Individual Customer,4.2,2021-06-13
+300,Minhas Inc,Raichur,Individual Customer,3.6,2021-03-13
+301,"Thaman, Choudhry and Bhagat",Chitradurga,Corporate,4.3,2020-02-25
+302,Narayanan Group,Ballari,Individual Customer,4.0,2018-10-09
+303,Yogi-Bhatnagar,Koppal,Corporate,3.8,2024-03-12
+304,Sehgal PLC,Vijayapura,Individual Customer,4.6,2018-11-10
+305,Arya PLC,Haveri,Individual Customer,4.1,2025-11-18
+306,Ahuja-Ben,Shivamogga,Corporate,3.7,2024-12-19
+307,"Bajaj, Dhingra and Mand",Davanagere,Individual Customer,4.4,2018-07-05
+308,Deol and Sons,Tumakuru,Individual Customer,3.9,2018-01-15
+309,"Mittal, Hans and Karpe",Belagavi,Corporate,4.5,2022-05-28
+310,"Barad, Lanka and Srinivasan",Kolar,Individual Customer,4.2,2016-07-05
+311,"Apte, Comar and Dara",Davanagere,Corporate,3.6,2018-11-22
+312,Lanka-Kapoor,Gadag,Individual Customer,4.3,2022-06-02
+313,Zachariah PLC,Chikballapur,Individual Customer,4.0,2025-07-22
+314,Gade-Grewal,Udupi,Corporate,3.8,2020-03-31
+315,Thaker-Choudhry,Udupi,Individual Customer,4.6,2020-12-22
+316,Shukla and Sons,Hassan,Corporate,4.1,2023-07-14
+317,"Deol, Zachariah and Joshi",Bengaluru Rural,Individual Customer,3.7,2021-04-02
+318,Kota-Sachar,Ballari,Individual Customer,4.4,2020-03-03
+319,"Comar, Soni and Venkataraman",Tumakuru,Corporate,3.9,2020-09-03
+320,Krish PLC,Bengaluru Rural,Individual Customer,4.5,2018-05-27
+321,Pathak-Contractor,Bagalkot,Individual Customer,4.2,2023-12-19
+322,Manne PLC,Ramanagara,Corporate,3.6,2021-05-06
+323,Hari-Kale,Kodagu,Individual Customer,4.3,2024-12-06
+324,"Balasubramanian, Yadav and Aggarwal",Hassan,Corporate,4.0,2023-03-10
+325,Chadha Group,Shivamogga,Individual Customer,3.8,2016-06-03
+326,Keer LLC,Haveri,Individual Customer,4.6,2019-03-30
+327,Dhar Ltd,Kalaburagi,Corporate,4.1,2025-09-18
+328,"Puri, Apte and Puri",Bagalkot,Individual Customer,3.7,2016-05-02
+329,"Gill, Hegde and Virk",Tumakuru,Corporate,4.4,2020-06-27
+330,"Nagar, Shukla and Bali",Davanagere,Individual Customer,3.9,2020-09-21
+331,Pant LLC,Bengaluru Urban,Individual Customer,4.5,2024-02-04
+332,Mannan-Prashad,Uttara Kannada,Corporate,4.2,2020-02-26
+333,Master-Srinivas,Dakshina Kannada,Individual Customer,3.6,2025-03-26
+334,"Mital, Ganesh and Ravel",Hassan,Individual Customer,4.3,2020-08-02
+335,Kumer Inc,Kalaburagi,Corporate,4.0,2023-12-22
+336,Rana Inc,Hassan,Individual Customer,3.8,2020-05-22
+337,Chana Inc,Ballari,Corporate,4.6,2020-01-12
+338,"Majumdar, Ghose and Palla",Chikballapur,Individual Customer,4.1,2019-01-26
+339,"Rege, Wable and Pathak",Ballari,Individual Customer,3.7,2017-04-13
+340,Handa LLC,Chitradurga,Corporate,4.4,2017-12-23
+341,Sen-Hans,Kalaburagi,Individual Customer,3.9,2023-10-07
+342,Pathak PLC,Haveri,Corporate,4.5,2023-10-09
+343,Loyal-Sarraf,Tumakuru,Individual Customer,4.2,2017-01-05
+344,"Bal, Doctor and Raman",Bengaluru Rural,Individual Customer,3.6,2025-04-05
+345,Kara-Ganesh,Bagalkot,Corporate,4.3,2024-12-30
+346,"Badami, Lal and Karnik",Gadag,Individual Customer,4.0,2023-05-31
+347,Luthra Group,Kodagu,Individual Customer,3.8,2023-10-07
+348,Borde-Hora,Mysuru,Corporate,4.6,2017-12-16
+349,Wali Ltd,Gadag,Individual Customer,4.1,2023-03-08
+350,Prakash Group,Koppal,Corporate,3.7,2020-03-04
+351,Patla-Sen,Bagalkot,Individual Customer,4.4,2020-09-18
+352,"Doshi, Saran and Dhar",Kodagu,Individual Customer,3.9,2018-02-17
+353,"Rana, Keer and Nagarajan",Chamarajanagar,Corporate,4.5,2022-12-30
+354,"Patel, Koshy and Char",Tumakuru,Individual Customer,4.2,2019-06-11
+355,"Chandra, Cheema and Goyal",Chamarajanagar,Corporate,3.6,2018-03-10
+356,Goswami-Chaudhari,Bidar,Individual Customer,4.3,2023-03-20
+357,"Som, Sule and Kannan",Yadgir,Individual Customer,4.0,2020-07-25
+358,Prabhakar Inc,Yadgir,Corporate,3.8,2020-06-03
+359,Chandra Inc,Gadag,Individual Customer,4.6,2021-03-22
+360,Mishra PLC,Gadag,Individual Customer,4.1,2022-05-05
+361,Prakash Ltd,Belagavi,Corporate,3.7,2024-11-22
+362,Parmer-Bhattacharyya,Belagavi,Individual Customer,4.4,2019-01-08
+363,Chaudhuri-Joshi,Udupi,Corporate,3.9,2024-07-15
+364,"Tiwari, Vaidya and Dua",Uttara Kannada,Individual Customer,4.5,2021-01-30
+365,Krishnamurthy and Sons,Ballari,Individual Customer,4.2,2017-10-29
+366,"Sathe, Golla and Ranganathan",Chikkamagaluru,Corporate,3.6,2016-06-29
+367,"Divan, Apte and Manne",Gadag,Individual Customer,4.3,2020-01-07
+368,Dhillon LLC,Dakshina Kannada,Corporate,4.0,2025-02-26
+369,Soni PLC,Bagalkot,Individual Customer,3.8,2016-10-09
+370,Solanki Inc,Tumakuru,Individual Customer,4.6,2025-07-24
+371,Sodhi-Narasimhan,Hassan,Corporate,4.1,2021-12-14
+372,"Varughese, Manne and Sundaram",Mysuru,Individual Customer,3.7,2023-10-30
+373,Date Group,Yadgir,Individual Customer,4.4,2018-01-06
+374,"Vyas, Bhatia and Behl",Bagalkot,Corporate,3.9,2022-02-23
+375,Bava-Bhargava,Chikkamagaluru,Individual Customer,4.5,2017-06-19
+376,Pandit Group,Kodagu,Corporate,4.2,2018-12-01
+377,Muni-Sangha,Kodagu,Individual Customer,3.6,2018-02-08
+378,"Jani, Manne and Cherian",Raichur,Individual Customer,4.3,2025-03-30
+379,Madan-Iyengar,Raichur,Corporate,4.0,2021-12-18
+380,Balakrishnan and Sons,Mandya,Individual Customer,3.8,2021-01-07
+381,Jha PLC,Kolar,Corporate,4.6,2016-10-17
+382,"Padmanabhan, Trivedi and Bala",Chikballapur,Individual Customer,4.1,2019-10-31
+383,Swaminathan-Sem,Raichur,Individual Customer,3.7,2021-01-12
+384,"Virk, Devan and Lala",Tumakuru,Corporate,4.4,2016-03-23
+385,Pant-Solanki,Chikkamagaluru,Individual Customer,3.9,2017-03-23
+386,Bajaj-Sachdeva,Kalaburagi,Individual Customer,4.5,2021-03-04
+387,"Shere, Rai and Borah",Kolar,Corporate,4.2,2023-09-05
+388,Sundaram-Varughese,Udupi,Individual Customer,3.6,2020-06-02
+389,Sridhar PLC,Haveri,Corporate,4.3,2025-12-10
+390,Pandya-Sundaram,Dharwad,Individual Customer,4.0,2018-06-07
+391,Padmanabhan and Sons,Kalaburagi,Individual Customer,3.8,2024-12-15
+392,Handa PLC,Mandya,Corporate,4.6,2016-10-31
+393,Sahota PLC,Belagavi,Individual Customer,4.1,2025-04-12
+394,"Kala, Vala and Patil",Kolar,Corporate,3.7,2023-05-31
+395,"Saran, Agrawal and Tiwari",Bengaluru Rural,Individual Customer,4.4,2018-08-10
+396,"Arora, Sundaram and Naik",Dharwad,Individual Customer,3.9,2021-07-29
+397,Sidhu and Sons,Ramanagara,Corporate,4.5,2021-01-03
+398,"Koshy, Dar and Oak",Gadag,Individual Customer,4.2,2023-07-26
+399,Pillay-Sandhu,Bengaluru Rural,Individual Customer,3.6,2019-02-23
+400,Ghosh Inc,Haveri,Corporate,4.3,2023-04-09
+401,Gaba-Dugal,Ballari,Individual Customer,4.0,2024-09-27
+402,Dara Group,Kolar,Corporate,3.8,2020-08-21
+403,"Mital, Pandya and Badami",Chikballapur,Individual Customer,4.6,2023-10-06
+404,"Verma, Gokhale and Goswami",Shivamogga,Individual Customer,4.1,2023-02-25
+405,"Pandit, Khanna and Pandya",Bidar,Corporate,3.7,2019-05-21
+406,Dara-Kale,Raichur,Individual Customer,4.4,2026-01-17
+407,Pradhan PLC,Mysuru,Corporate,3.9,2020-08-19
+408,Mallick-Yadav,Chitradurga,Individual Customer,4.5,2021-10-16
+409,"Subramaniam, Dhaliwal and Sethi",Yadgir,Individual Customer,4.2,2024-08-26
+410,"Yogi, Nanda and Sehgal",Koppal,Corporate,3.6,2021-08-17
+411,Baral Group,Bagalkot,Individual Customer,4.3,2019-09-25
+412,Dube Ltd,Udupi,Individual Customer,4.0,2021-06-02
+413,Khanna-Contractor,Bidar,Corporate,3.8,2021-06-23
+414,"Pradhan, Dugar and Balasubramanian",Uttara Kannada,Individual Customer,4.6,2025-10-26
+415,"Mukhopadhyay, Verma and Gupta",Mysuru,Corporate,4.1,2018-02-28
+416,"Deshpande, Rastogi and Sachdev",Chamarajanagar,Individual Customer,3.7,2020-08-31
+417,Pandey-Shankar,Kalaburagi,Individual Customer,4.4,2020-05-23
+418,Kata-Gera,Vijayapura,Corporate,3.9,2024-11-02
+419,"Pandit, Devan and Dugar",Bidar,Individual Customer,4.5,2020-02-23
+420,Mistry-Bhagat,Gadag,Corporate,4.2,2020-09-18
+421,Wadhwa-Morar,Bidar,Individual Customer,3.6,2019-08-25
+422,Chaudry Ltd,Mysuru,Individual Customer,4.3,2021-08-17
+423,Gaba-Rajagopal,Tumakuru,Corporate,4.0,2018-12-12
+424,Sanghvi-Sur,Chikkamagaluru,Individual Customer,3.8,2017-01-04
+425,Bedi-Lall,Yadgir,Individual Customer,4.6,2025-07-27
+426,Balakrishnan LLC,Kodagu,Corporate,4.1,2019-09-22
+427,Dubey-Oommen,Tumakuru,Individual Customer,3.7,2025-06-20
+428,"Zacharia, Chaudhari and Chaudhari",Davanagere,Corporate,4.4,2018-09-07
+429,"Brar, Rau and Sandal",Shivamogga,Individual Customer,3.9,2023-03-14
+430,"Karnik, Gour and Narang",Kalaburagi,Individual Customer,4.5,2017-02-22
+431,Arya-Kalla,Vijayapura,Corporate,4.2,2017-09-22
+432,Varughese Group,Kolar,Individual Customer,3.6,2016-06-04
+433,"Barad, Suresh and Sem",Bengaluru Urban,Corporate,4.3,2024-11-23
+434,Khare Ltd,Belagavi,Individual Customer,4.0,2021-07-07
+435,Varughese-Ratta,Bagalkot,Individual Customer,3.8,2021-03-15
+436,Cheema-Lad,Kodagu,Corporate,4.6,2025-09-22
+437,"Mann, Bhavsar and Pall",Kolar,Individual Customer,4.1,2026-02-05
+438,"Dhingra, Saraf and Jani",Yadgir,Individual Customer,3.7,2020-11-05
+439,Kala Ltd,Bagalkot,Corporate,4.4,2022-12-13
+440,Chaudhari and Sons,Uttara Kannada,Individual Customer,3.9,2021-02-24
+441,Banerjee Ltd,Kodagu,Corporate,4.5,2020-08-15
+442,Kapur-Rajagopalan,Vijayapura,Individual Customer,4.2,2019-05-22
+443,Merchant PLC,Kodagu,Individual Customer,3.6,2022-06-02
+444,Raman PLC,Shivamogga,Corporate,4.3,2025-07-16
+445,Peri-Chanda,Vijayapura,Individual Customer,4.0,2025-11-21
+446,Dave Ltd,Kalaburagi,Corporate,3.8,2019-02-21
+447,Nayar PLC,Yadgir,Individual Customer,4.6,2024-12-16
+448,"Tripathi, Jayaraman and Bhavsar",Hassan,Individual Customer,4.1,2016-07-21
+449,Lala-Shroff,Davanagere,Corporate,3.7,2024-08-24
+450,Mody Group,Bagalkot,Individual Customer,4.4,2021-11-17
+451,Bhat-Datta,Ballari,Individual Customer,3.9,2018-10-30
+452,"Date, Sankar and Ahluwalia",Chikkamagaluru,Corporate,4.5,2016-12-09
+453,"Malhotra, Mishra and Zachariah",Gadag,Individual Customer,4.2,2023-04-06
+454,Shanker-Srinivas,Haveri,Corporate,3.6,2022-11-12
+455,Deep LLC,Udupi,Individual Customer,4.3,2023-06-04
+456,"Sane, Tank and Pal",Udupi,Individual Customer,4.0,2016-11-30
+457,Mohanty Group,Kolar,Corporate,3.8,2017-08-17
+458,"Tripathi, Minhas and Murty",Koppal,Individual Customer,4.6,2020-12-05
+459,Chokshi-Sinha,Shivamogga,Corporate,4.1,2020-03-13
+460,Bedi LLC,Belagavi,Individual Customer,3.7,2017-12-28
+461,Shanker-Rama,Kalaburagi,Individual Customer,4.4,2016-06-02
+462,Raval-Dutt,Mysuru,Corporate,3.9,2026-03-04
+463,Chand Inc,Chikkamagaluru,Individual Customer,4.5,2023-12-12
+464,"Oza, Singhal and Jhaveri",Koppal,Individual Customer,4.2,2017-10-12
+465,Gala Inc,Kodagu,Corporate,3.6,2024-04-01
+466,Pau and Sons,Bengaluru Urban,Individual Customer,4.3,2016-04-05
+467,Butala Inc,Shivamogga,Corporate,4.0,2016-04-06
+468,Uppal LLC,Mysuru,Individual Customer,3.8,2016-05-26
+469,"Talwar, Kaul and More",Haveri,Individual Customer,4.6,2021-12-09
+470,Mane PLC,Ballari,Corporate,4.1,2018-08-08
+471,Patla-Kara,Kolar,Individual Customer,3.7,2016-07-08
+472,"Srivastava, Ben and Parsa",Raichur,Corporate,4.4,2023-09-16
+473,Sarkar-Nagy,Vijayapura,Individual Customer,3.9,2019-01-17
+474,Rout Group,Tumakuru,Individual Customer,4.5,2022-05-06
+475,Krishnamurthy Ltd,Bengaluru Rural,Corporate,4.2,2019-08-10
+476,"Dash, Balay and Ramanathan",Ballari,Individual Customer,3.6,2019-12-30
+477,"Varty, Karpe and Hayre",Kodagu,Individual Customer,4.3,2021-03-09
+478,Dhaliwal Inc,Bidar,Corporate,4.0,2025-10-11
+479,Solanki-Deshpande,Mysuru,Individual Customer,3.8,2024-02-17
+480,Lalla Group,Raichur,Corporate,4.6,2020-06-19
+481,Dayal-Dara,Chikballapur,Individual Customer,4.1,2018-07-02
+482,"Randhawa, Dhar and Karnik",Dharwad,Individual Customer,3.7,2020-02-23
+483,Kala-Rattan,Shivamogga,Corporate,4.4,2025-04-01
+484,Dugar Inc,Kolar,Individual Customer,3.9,2019-10-01
+485,Koshy Ltd,Tumakuru,Corporate,4.5,2020-05-22
+486,Bava Inc,Mandya,Individual Customer,4.2,2019-02-03
+487,Mann-Shroff,Chitradurga,Individual Customer,3.6,2023-08-17
+488,"Sachdeva, Bhakta and Sankar",Vijayapura,Corporate,4.3,2021-01-23
+489,Mohan Inc,Gadag,Individual Customer,4.0,2022-11-07
+490,Roy Group,Chitradurga,Individual Customer,3.8,2023-01-28
+491,"Pathak, Padmanabhan and Chakrabarti",Dharwad,Corporate,4.6,2020-02-03
+492,Dutt-Saxena,Chikballapur,Individual Customer,4.1,2024-01-11
+493,Tailor Group,Yadgir,Corporate,3.7,2020-02-03
+494,"Narayanan, Oza and Zachariah",Bagalkot,Individual Customer,4.4,2025-04-25
+495,Sani-Sampath,Kalaburagi,Individual Customer,3.9,2016-10-23
+496,Goda Inc,Belagavi,Corporate,4.5,2022-04-18
+497,"Chandra, Setty and Bawa",Bengaluru Urban,Individual Customer,4.2,2017-12-22
+498,Chauhan PLC,Bengaluru Rural,Corporate,3.6,2021-10-25
+499,"Din, Kunda and Suresh",Bidar,Individual Customer,4.3,2025-03-24
+500,"Agate, Gulati and Rattan",Davanagere,Individual Customer,4.0,2022-07-19

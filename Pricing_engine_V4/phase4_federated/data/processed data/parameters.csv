@@ -1,0 +1,10 @@
+id,code,name,data_type
+1,A1,Location Zone & Accessibility,categorical
+2,A2,Worker Skill Level,categorical
+3,A3,Service Type & Complexity,categorical
+4,A4,Experience & Expertise,numeric
+5,A5,Service Timing & Availability,categorical
+6,A6,Certification & License,categorical
+7,A7,Project Size / Work Scope,categorical
+8,A8,Customer Urgency,categorical
+9,A9,Demand & Time Factors,categorical

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.env
+.env.local
+
+# Node
+node_modules/
+.next/
+out/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+__MACOSX/
+
+# Large ML artifacts (copy via setup script)
+backend/models/*.pkl
+
+# Legacy nested venv
+Pricing_engine_V4/**/.venv/
+
+# Docker
+pgdata/
+
+# Build
+dist/
+*.log

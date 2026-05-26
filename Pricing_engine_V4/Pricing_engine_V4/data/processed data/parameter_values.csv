@@ -1,0 +1,39 @@
+parameter_id,option_code,option_name,description,is_default
+1,DIR,Direct Service,Service provided directly by worker without any platform involvement,True
+1,APP,App-Based Service,Service booked through mobile apps or aggregator platforms,False
+1,PRO,Nearby Location,"Work location is nearby, requiring minimal travel time",False
+1,DIS,Far Location,"Work location is far, requiring additional travel time and cost",False
+1,RES,Residential Premises,Service performed in residential buildings like houses or apartments,False
+1,COM,Commercial Premises,Service performed in commercial spaces like offices or shops,False
+2,BEG,Beginner Level,Worker has basic skills with limited experience,False
+2,INT,Intermediate Level,Worker has moderate experience and can handle most tasks,False
+2,EXP,Expert Level,Worker has high expertise and can handle complex tasks,False
+2,FST,Fast Worker,Worker completes tasks quickly with high efficiency,False
+2,SLW,Slow Worker,Worker takes more time to complete tasks,False
+3,LOW,Low Demand,Demand for service is low with fewer job requests,False
+3,MED,Medium Demand,Moderate demand with steady flow of job requests,False
+3,HIG,High Demand,High demand with frequent job bookings,False
+3,PEK,Peak Demand,Very high demand during peak times with urgent requirements,False
+5,DAY,Day Shift,Work is performed during regular daytime hours,True
+5,EVN,Early Morning Shift,Work is performed early in the morning before normal hours,False
+5,NGT,Night Shift,Work is performed during night hours,False
+5,WKD,Weekend Service,Service requested during weekends,False
+5,HOL,Public Holiday Service,Service requested on public holidays,False
+6,NON,No Certification,Worker has no formal certification,True
+6,MCH,Basic Trade Certification,Worker has basic trade certification,False
+6,REP,Government License,Worker has official government license,False
+6,MIX,Multiple Certifications,Worker holds multiple certifications or licenses,False
+7,SML,Small Project,Small-scale work with limited scope,False
+7,MED,Medium Project,Medium-scale work with moderate scope,False
+7,LRG,Large Project,Large-scale work requiring more time and effort,False
+7,DNS,High Workload,Work involves high workload or complexity,False
+7,SPR,Low Workload,Work involves low workload or simpler tasks,False
+8,NOW,Immediate Service,Service required immediately,False
+8,TMR,Next Day Service,Service scheduled for the next day,False
+8,REG,Scheduled This Week,Service planned within the current week,True
+8,RSH,Urgent Pre-Deadline Work,Urgent work before a deadline or critical situation,False
+9,NRM,Normal Demand Period,Normal demand period without urgency,True
+9,PEK,Peak Season Demand,High demand during peak seasons,False
+9,FST,Festival Demand,Increased demand during festivals,False
+9,EVT,Event-Based Demand,Demand driven by special events or occasions,False
+9,SUM,Summer Demand,Higher demand during summer season,False

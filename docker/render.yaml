@@ -1,0 +1,22 @@
+# Render.com Blueprint — Backend API
+services:
+  - type: web
+    name: shramic-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: shramic-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://your-app.vercel.app
+
+databases:
+  - name: shramic-db
+    plan: free
+    databaseName: pricing_engine
+    user: pricing_engine
